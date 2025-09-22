@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="7" passed="7" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-22T15:11:15 GMT+03:00" name="Default suite" finished-at="2025-09-22T15:11:25 GMT+03:00" duration-ms="9859">
+    <groups>
+    </groups>
+    <test started-at="2025-09-22T15:11:15 GMT+03:00" name="Default test" finished-at="2025-09-22T15:11:25 GMT+03:00" duration-ms="9859">
+      <class name="myTestCases">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:myTestCases@4562e04d]" started-at="2025-09-22T15:11:14 GMT+03:00" name="setUp" finished-at="2025-09-22T15:11:15 GMT+03:00" duration-ms="937" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="mySetup()[pri:0, instance:myTestCases@4562e04d]" started-at="2025-09-22T15:11:15 GMT+03:00" name="mySetup" finished-at="2025-09-22T15:11:17 GMT+03:00" duration-ms="1920" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mySetup -->
+        <test-method is-config="true" signature="goToLoginPage()[pri:0, instance:myTestCases@4562e04d]" started-at="2025-09-22T15:11:17 GMT+03:00" name="goToLoginPage" finished-at="2025-09-22T15:11:18 GMT+03:00" duration-ms="321" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- goToLoginPage -->
+        <test-method signature="CheckLoginScenarios(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:myTestCases@4562e04d]" started-at="2025-09-22T15:11:18 GMT+03:00" name="CheckLoginScenarios" data-provider="loginData" finished-at="2025-09-22T15:11:18 GMT+03:00" duration-ms="430" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[required]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CheckLoginScenarios -->
+        <test-method is-config="true" signature="goToLoginPage()[pri:0, instance:myTestCases@4562e04d]" started-at="2025-09-22T15:11:18 GMT+03:00" name="goToLoginPage" finished-at="2025-09-22T15:11:18 GMT+03:00" duration-ms="380" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- goToLoginPage -->
+        <test-method signature="CheckLoginScenarios(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:myTestCases@4562e04d]" started-at="2025-09-22T15:11:18 GMT+03:00" name="CheckLoginScenarios" data-provider="loginData" finished-at="2025-09-22T15:11:19 GMT+03:00" duration-ms="487" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Admin]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[required]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CheckLoginScenarios -->
+        <test-method is-config="true" signature="goToLoginPage()[pri:0, instance:myTestCases@4562e04d]" started-at="2025-09-22T15:11:19 GMT+03:00" name="goToLoginPage" finished-at="2025-09-22T15:11:19 GMT+03:00" duration-ms="258" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- goToLoginPage -->
+        <test-method signature="CheckLoginScenarios(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:myTestCases@4562e04d]" started-at="2025-09-22T15:11:19 GMT+03:00" name="CheckLoginScenarios" data-provider="loginData" finished-at="2025-09-22T15:11:20 GMT+03:00" duration-ms="472" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[admin123]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[required]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CheckLoginScenarios -->
+        <test-method is-config="true" signature="goToLoginPage()[pri:0, instance:myTestCases@4562e04d]" started-at="2025-09-22T15:11:20 GMT+03:00" name="goToLoginPage" finished-at="2025-09-22T15:11:20 GMT+03:00" duration-ms="319" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- goToLoginPage -->
+        <test-method signature="CheckLoginScenarios(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:myTestCases@4562e04d]" started-at="2025-09-22T15:11:20 GMT+03:00" name="CheckLoginScenarios" data-provider="loginData" finished-at="2025-09-22T15:11:20 GMT+03:00" duration-ms="436" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[required]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CheckLoginScenarios -->
+        <test-method is-config="true" signature="goToLoginPage()[pri:0, instance:myTestCases@4562e04d]" started-at="2025-09-22T15:11:20 GMT+03:00" name="goToLoginPage" finished-at="2025-09-22T15:11:21 GMT+03:00" duration-ms="253" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- goToLoginPage -->
+        <test-method signature="CheckLoginScenarios(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:myTestCases@4562e04d]" started-at="2025-09-22T15:11:21 GMT+03:00" name="CheckLoginScenarios" data-provider="loginData" finished-at="2025-09-22T15:11:22 GMT+03:00" duration-ms="1427" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Admin]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[wrongPass]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[invalid]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CheckLoginScenarios -->
+        <test-method is-config="true" signature="goToLoginPage()[pri:0, instance:myTestCases@4562e04d]" started-at="2025-09-22T15:11:22 GMT+03:00" name="goToLoginPage" finished-at="2025-09-22T15:11:22 GMT+03:00" duration-ms="256" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- goToLoginPage -->
+        <test-method signature="CheckLoginScenarios(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:myTestCases@4562e04d]" started-at="2025-09-22T15:11:22 GMT+03:00" name="CheckLoginScenarios" data-provider="loginData" finished-at="2025-09-22T15:11:23 GMT+03:00" duration-ms="1123" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[wrongUser]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[admin123]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[invalid]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CheckLoginScenarios -->
+        <test-method is-config="true" signature="goToLoginPage()[pri:0, instance:myTestCases@4562e04d]" started-at="2025-09-22T15:11:23 GMT+03:00" name="goToLoginPage" finished-at="2025-09-22T15:11:24 GMT+03:00" duration-ms="263" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- goToLoginPage -->
+        <test-method signature="CheckLoginScenarios(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:myTestCases@4562e04d]" started-at="2025-09-22T15:11:24 GMT+03:00" name="CheckLoginScenarios" data-provider="loginData" finished-at="2025-09-22T15:11:25 GMT+03:00" duration-ms="1489" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Admin]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[admin123]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[success]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CheckLoginScenarios -->
+      </class> <!-- myTestCases -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
